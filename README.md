@@ -8,7 +8,7 @@ Use Node.js 22 or newer. Run `npm install`, then `npm run dev`. For production, 
 
 ## Stack
 
-React, TypeScript, Vite, Lucide React, Space Grotesk, Node.js and SVG. The image generator uses orthographic ray casting, seeded noise, diffuse lighting and ring shadows. Bookmarks stay in your browser.
+React, TypeScript, Vite, Lucide React, Space Grotesk, Node.js, Sharp and SVG. The image generator uses orthographic ray casting, seeded noise, diffuse lighting and ring shadows. Bookmarks stay in your browser.
 
 ## Data
 
